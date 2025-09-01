@@ -1,0 +1,42 @@
+{
+  "project": {
+    "name": "homework-calculator",
+    "description": "基于 calculator.py 的计算器项目配置",
+    "version": "1.0.0",
+    "main_file": "calculator.py"
+  },
+  "calculator_class": {
+    "name": "Calculator",
+    "methods": [
+      "add",
+      "subtract", 
+      "multiply",
+      "divide",
+      "get_info"
+    ],
+    "properties": {
+      "version": "1.0.0",
+      "author": "Student"
+    }
+  },
+  "testing": {
+    "test_file": "test_calculator.py",
+    "framework": "unittest",
+    "coverage": [
+      "basic_operations",
+      "error_handling",
+      "info_retrieval"
+    ]
+  },
+  "demo_values": {
+    "operand1": 10,
+    "operand2": 5,
+    "operations": ["add", "subtract", "multiply", "divide"]
+  },
+  "error_handling": {
+    "division_by_zero": {
+      "exception": "ValueError",
+      "message": "除数不能为零"
+    }
+  }
+}
